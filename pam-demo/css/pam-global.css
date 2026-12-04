@@ -1,0 +1,51 @@
+
+:root{--pam-font:"Nunito Sans","Segoe UI",sans-serif}
+html body,html body :is(button,input,select,textarea,h1,h2,h3,h4,.table-book,.display,.titulo){font-family:var(--pam-font)}
+html body :is(h1,h2,h3,h4){letter-spacing:-.025em}
+#appScreen #main{border:0;box-shadow:none;border-radius:18px}
+#appScreen :is(.tab,.btn,.chip,.modal), .pam-page .btn{border-radius:10px}
+#appScreen .stamp{border-radius:999px;font-family:var(--pam-font)}
+#appScreen table td:last-child > form{display:inline-block;margin:.15rem .2rem}
+#appScreen table td:last-child > :is(a,button){margin:.15rem .2rem}
+.pam-page{max-width:1050px;margin:2rem auto;padding:0 20px}
+.pam-page form{margin:.6rem 0}
+.pam-page input[type=checkbox]{width:auto}
+.pam-record{background:var(--paper-card);padding:1rem 1.25rem;margin:1rem 0;border-radius:16px}
+.pam-actions,.pam-shortcuts{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.pam-shortcuts{max-width:1180px;margin:12px auto;padding:0 20px}
+@keyframes pam-soft-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){.pam-page,.pam-record,#appScreen #main>.section-head{animation:pam-soft-in .22s ease-out}}
+#readerShell .reader-page #bookText{font-family:var(--pam-font)}
+#appScreen .pam-shortcuts a.btn {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  box-shadow: none;
+  color: var(--ink);
+  min-height: 44px;
+  text-decoration: none;
+  transform: none;
+}
+
+#appScreen .pam-shortcuts a.btn:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, currentColor 13%, transparent);
+}
+
+#appScreen .pam-shortcuts a.btn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #appScreen .pam-shortcuts a.btn {
+    transition: background-color .18s ease-out, transform .18s ease-out;
+  }
+
+  #appScreen .pam-shortcuts a.btn:is(:hover, :focus-visible) { transform: translateY(-2px); }
+  #appScreen .pam-shortcuts a.btn:active { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #appScreen .pam-shortcuts a.btn { transition: none; }
+}
+

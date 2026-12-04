@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-labelledby="title desc">
+  <title id="title">Capa ilustrada de Teoria do Medalhão, de Machado de Assis</title>
+  <desc id="desc">Medalhão dourado sobre fundo ameixa escuro.</desc>
+  <rect width="300" height="450" fill="#403147"/>
+  <path d="M14 14h272v422H14zM25 25h250v400H25z" fill="none" stroke="#C8A568" stroke-width="1" opacity=".66"/>
+  <text x="34" y="52" fill="#DCC79D" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="1.7">LITERATURA BRASILEIRA</text>
+  <text x="34" y="94" fill="#FFF7E9" font-family="Georgia,serif" font-size="24">Teoria do</text>
+  <text x="34" y="123" fill="#FFF7E9" font-family="Georgia,serif" font-size="24">Medalhão</text>
+  <path d="M150 153v35" stroke="#C8A568" stroke-width="4"/>
+  <circle cx="150" cy="259" r="74" fill="#B99150"/>
+  <circle cx="150" cy="259" r="62" fill="#403147" stroke="#E2C98F" stroke-width="3"/>
+  <circle cx="150" cy="259" r="47" fill="none" stroke="#E2C98F" stroke-width="1.5"/>
+  <path d="M132 277c5-25 12-38 20-38s15 13 20 38m-34-36c0-13 6-21 14-21s14 8 14 21" fill="none" stroke="#E2C98F" stroke-width="4"/>
+  <text x="34" y="390" fill="#FFF7E9" font-family="Georgia,serif" font-size="15">Machado de Assis</text>
+  <text x="34" y="411" fill="#DCC79D" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.5">CONTO · ACERVO DIGITAL</text>
+</svg>
+

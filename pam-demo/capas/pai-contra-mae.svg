@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-labelledby="title desc">
+  <title id="title">Capa ilustrada de Pai Contra Mãe, de Machado de Assis</title>
+  <desc id="desc">Corrente interrompida e um pequeno berço em composição simbólica.</desc>
+  <rect width="300" height="450" fill="#354B43"/>
+  <path d="M24 24h252v402H24z" fill="none" stroke="#D8C8A3" stroke-width="1" opacity=".55"/>
+  <text x="38" y="54" fill="#D8C8A3" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="1.7">LITERATURA BRASILEIRA</text>
+  <text x="38" y="97" fill="#F7F0E1" font-family="Georgia,serif" font-size="26">Pai Contra Mãe</text>
+  <path d="M66 217c0-20 26-20 26 0s-26 20-26 0Zm30 0c0-20 26-20 26 0s-26 20-26 0Z" fill="none" stroke="#D5A968" stroke-width="7"/>
+  <path d="m121 205 14 20m0-20-14 20" stroke="#D5A968" stroke-width="4"/>
+  <path d="M163 198v72m0-55 62-20m-62 20-58-20m0 0-17 31m17-31 17 31m103-31-17 31m17-31 17 31" fill="none" stroke="#E5D6B7" stroke-width="3"/>
+  <path d="M77 292h147l-12 42H89z" fill="none" stroke="#D8C8A3" stroke-width="3"/>
+  <path d="M91 292c9-26 28-39 59-39s50 13 60 39" fill="none" stroke="#D8C8A3" stroke-width="3"/>
+  <text x="38" y="390" fill="#F7F0E1" font-family="Georgia,serif" font-size="15">Machado de Assis</text>
+  <text x="38" y="411" fill="#D8C8A3" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.5">CONTO · ACERVO DIGITAL</text>
+</svg>
+

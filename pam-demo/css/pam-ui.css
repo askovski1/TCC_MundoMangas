@@ -1,0 +1,37 @@
+
+#appScreen, .site-header,.hero,.purpose,.team,.donation,.reader-shell {font-family:'Nunito Sans','Segoe UI',system-ui,sans-serif}
+#appScreen :is(h1,h2,h3,.titulo,.display), :is(.hero,.purpose,.team,.donation) :is(h1,h2,h3), #readerShell :is(h1,.reader-book-title,.reader-btn,.reader-toc) {font-family:'Nunito Sans','Segoe UI',system-ui,sans-serif;letter-spacing:-.025em}
+#appScreen :is(.book-card,.catalog-hero,.book-art,.search-box,.modal), .hero-image, #readerShell :is(.reader-page,.reader-toc){border-radius:14px}
+#appScreen .book-card,#readerShell :is(.reader-header,.reader-page,.reader-toc){box-shadow:none}
+#appScreen :is(.book-card-actions .btn,.search-box,.chip),body :is(.button,.header-login,.landing-theme-toggle),#readerShell .reader-btn{border-radius:9px}
+.catalog-hero .catalog-steps,.details-link span,.section-number,.hero-index {display:none}
+.hero-image {overflow:hidden}
+.catalog-access {display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1rem 0 .75rem}
+.catalog-access strong {font-size:.85rem;margin-right:.3rem}
+.catalog-access button[aria-pressed=true]{background:#24456a;color:#fff}
+.book-grid [hidden] {display:none!important}
+.book-grid .book-card .book-art {height:clamp(205px,23vw,250px);display:grid;place-items:center;padding:16px}
+.book-grid .book-card .book-art>.book-cover {display:block;width:auto;max-width:100%;height:100%;aspect-ratio:2/3;object-fit:contain;object-position:center;margin:0;transform:none!important}
+.book-grid .book-card .book-art>.book-cover-fallback {display:flex}
+.book-grid .book-card .titulo {min-height:2.45em}
+.book-grid .book-card-actions {min-height:2.5rem}
+.book-grid .book-card-actions:has(.catalog-action-toggle:not([hidden])) {display:grid;grid-template-columns:minmax(0,1fr) 2.6rem;gap:.45rem}
+.book-grid .book-card-actions .catalog-action-toggle {width:100%;min-width:0;min-height:2.5rem;padding:0;font:700 1rem system-ui}
+.logout-form{margin:0}.logout-form button{cursor:pointer}
+body:has(#readerShell){margin:0;background:#14151a}
+body:has(#readerShell.light){background:#f6f3f8}
+#readerShell{width:100%;max-width:none;margin:0;padding:0;border:0;background:#14151a;--reader-paper:#1c1e25;--reader-ink:#eeedf1;--reader-muted:#b9b5c2;--reader-accent:#d4baf2}
+#readerShell.light{background:#f6f3f8;--reader-paper:#fffcff;--reader-ink:#30283a;--reader-muted:#61586d;--reader-accent:#634389}
+#readerShell .reader-header{background:var(--reader-paper);backdrop-filter:none}
+#readerShell .reader-page #bookText{font-family:Georgia,serif;line-height:1.8}
+#readerShell .reader-page #bookText p{font-weight:400}
+#readerShell .reader-toc{scrollbar-width:thin;scrollbar-color:var(--reader-muted) transparent}
+@keyframes pam-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+ .catalog-hero,.hero-copy>:is(.eyebrow,h1,.hero-text,.hero-actions),.hero-image{animation:pam-enter .38s ease-out both}
+ .hero-copy .hero-text{animation-delay:.08s}.hero-copy .hero-actions{animation-delay:.12s}
+ .book-grid .book-card{transition:transform .18s ease,border-color .18s ease}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.book-grid .book-card:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.catalog-hero,.hero-copy>*,.hero-image,.book-grid .book-card,.book-cover{animation:none!important;transition:none!important;transform:none!important}}
+

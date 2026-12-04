@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-labelledby="title desc">
+  <title id="title">Capa ilustrada de O Espelho, de Machado de Assis</title>
+  <desc id="desc">Moldura oval e reflexo abstrato em tons de azul-petróleo e marfim.</desc>
+  <rect width="300" height="450" fill="#173C4A"/>
+  <path d="M0 20h300M0 430h300" stroke="#D7C8A2" stroke-width="1" opacity=".45"/>
+  <text x="22" y="42" fill="#D7C8A2" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">LITERATURA BRASILEIRA</text>
+  <text x="22" y="88" fill="#F6F0E2" font-family="Georgia,serif" font-size="31">O Espelho</text>
+  <ellipse cx="150" cy="240" rx="76" ry="112" fill="#D7C8A2"/>
+  <ellipse cx="150" cy="236" rx="63" ry="98" fill="#284F5B"/>
+  <path d="M133 208c0-19 11-32 26-32s25 13 25 32c0 16-9 28-25 28s-26-12-26-28Zm-21 94c7-37 24-56 47-56s40 19 47 56v12h-94Z" fill="#D9DED5" opacity=".88"/>
+  <path d="M77 356h146M95 369h110" stroke="#D7C8A2" stroke-width="2" opacity=".7"/>
+  <text x="22" y="409" fill="#F6F0E2" font-family="Georgia,serif" font-size="16">Machado de Assis</text>
+  <text x="22" y="427" fill="#D7C8A2" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.7">CONTO · ACERVO DIGITAL</text>
+</svg>
+

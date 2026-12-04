@@ -1,0 +1,51 @@
+
+/* The collection is a borderless shelf. Keyboard focus keeps a distinct outline. */
+#appScreen {
+  --shelf-card:#fff;--shelf-stage:#ebf2f7;--shelf-glow:#d6e8f2;
+  --shelf-muted:#526171;--shelf-accent:#275477;--shelf-action:#e4eef6;
+}
+html.dark #appScreen {
+  --shelf-card:#20242b;--shelf-stage:#282f3a;--shelf-glow:#354254;
+  --shelf-muted:#bdc6d3;--shelf-accent:#c0d9f0;--shelf-action:#2c3b4d;
+}
+#appScreen .brand-mark.school-brand {
+  position:relative;overflow:hidden;flex:0 0 44px;width:44px;height:44px;
+  border-radius:50%;background:#6524ad;box-shadow:0 0 0 1px #c69be8;
+}
+#appScreen .school-brand img {position:absolute;display:block;width:520.94%;max-width:none;height:auto;left:-31.62%;top:-11.11%}
+#appScreen #main:has(.book-grid) {border:0;outline:none;box-shadow:none;background:transparent}
+#appScreen #main .catalog-hero {border:0;box-shadow:none;background:var(--shelf-stage);border-radius:20px}
+#appScreen .book-grid {gap:clamp(14px,2vw,24px)}
+#appScreen .book-grid .book-card-rich {border:0;box-shadow:none;overflow:hidden;background:var(--shelf-card);border-radius:19px}
+#appScreen .book-grid .book-card-rich:focus-visible {outline:2px solid var(--shelf-accent);outline-offset:3px}
+#appScreen .book-grid .book-card .book-art {
+  border:0;outline:none;border-radius:0;box-shadow:none;
+  background:radial-gradient(ellipse at 48% 70%,var(--shelf-glow),transparent 72%),var(--shelf-stage);
+}
+#appScreen .book-grid .book-card .book-art::before,#appScreen .book-grid .book-card .book-art::after {content:none;display:none}
+#appScreen .book-grid .book-card .book-cover {border-radius:3px 6px 6px 3px;filter:drop-shadow(6px 10px 12px #0c172344)}
+#appScreen .book-grid .book-card-body {padding:16px 16px 15px}
+#appScreen .book-grid .cat-label,#appScreen .book-grid .autor,#appScreen .book-grid .available-line {color:var(--shelf-muted)}
+#appScreen .book-grid .titulo {font-size:1.05rem;line-height:1.23}
+#appScreen .book-grid .book-availability {
+  border:0;color:var(--shelf-accent);background:var(--shelf-card);
+  font-size:.64rem;letter-spacing:.035em;box-shadow:none;
+}
+#appScreen .book-grid .book-availability.unavailable {color:var(--shelf-muted)}
+#appScreen .book-grid .book-card-actions .btn:not(.catalog-action-toggle) {
+  border:0;background:var(--shelf-action);color:var(--shelf-accent);box-shadow:none;
+}
+#appScreen .book-grid .book-card-actions .btn:not(.catalog-action-toggle):hover {filter:brightness(1.09)}
+#appScreen .book-grid .book-card-actions .catalog-action-toggle:not([hidden]) {border:0;background:var(--shelf-action);color:var(--shelf-accent)}
+#appScreen .book-grid .details-link {padding-bottom:0;color:var(--shelf-muted);border:0}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  #appScreen .book-grid .book-card-rich {transition:transform .22s ease,box-shadow .22s ease}
+  #appScreen .book-grid .book-card-rich:hover {transform:translateY(-3px);box-shadow:0 9px 22px #111b2726}
+  #appScreen .book-grid .book-card-rich .book-art > .book-cover {transition:transform .3s ease,filter .3s ease}
+  #appScreen .book-grid .book-card-rich:hover .book-art > .book-cover {transform:translateY(-5px) scale(1.025)!important}
+}
+@media(prefers-reduced-motion:reduce) {
+  #appScreen .book-grid *, #appScreen .book-grid .book-card-rich:hover {animation:none!important;transition:none!important;transform:none!important}
+}
+
+

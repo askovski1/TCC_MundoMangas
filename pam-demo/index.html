@@ -1,0 +1,105 @@
+<!-- CODEX-MARKER [PAM-LANDING]: página inicial e controles de aparência. Comentário interno, não renderiza na interface. -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAM | Biblioteca Escolar Maria de Lourdes Vieira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/landing.css?v=20261110-visual-2">
+<link rel="stylesheet" href="css/landing-appearance.css?v=20261110-visual-2">
+<link rel="stylesheet" href="css/pam.css">
+<script src="js/theme.js?v=20261110-2"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="css/pam-ui.css?v=20261125-auditoria">
+<link rel="stylesheet" href="css/auth-ui.css?v=20261125-maria">
+<style>
+.landing-school-seal{position:relative;display:inline-block;flex-shrink:0;overflow:hidden;vertical-align:middle;border-radius:50%;width:var(--seal-size,30px);height:var(--seal-size,30px);background:#6c24ba;box-shadow:0 0 0 1px #d8b8ff}
+.landing-school-seal img{display:block;position:absolute;width:520.94%;max-width:none;height:auto;left:-31.62%;top:-11.11%}
+.site-header .landing-school-seal{margin-left:.4rem}
+@media(max-width:570px){.site-header .landing-school-seal{--seal-size:24px;margin-left:.25rem}}
+</style>
+<link rel="stylesheet" href="css/pam-global.css?v=20261126">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#inicio">PAM <span>Biblioteca Escolar Maria de Lourdes Vieira</span><i class="landing-school-seal" aria-hidden="true"><img src="capas/marca-maria-cartaz.jpg" alt="" width="1219" height="1290"></i></a>
+  <nav aria-label="Navegacao principal"><a href="#proposito">Proposito</a><a href="#doacoes">Doar livros</a><a href="#quem-somos">Quem somos</a></nav>
+  <a class="header-login" href="biblioteca.html">Entrar</a>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-copy">
+      <p class="eyebrow">ACERVO, LEITURA E AUTONOMIA</p>
+      <h1>Biblioteca<br>Escolar Maria.</h1>
+      <p class="hero-text">Um jeito mais simples de descobrir livros, acompanhar emprestimos e deixar a leitura circular pela escola.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="biblioteca.html">Acessar biblioteca</a>
+        <a class="button button-quiet" href="#proposito">Conhecer o projeto <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <div class="hero-image" role="img" aria-label="Estudantes estudando em uma biblioteca moderna"></div>
+    <div class="hero-index"><span>01</span><span>03</span></div>
+  </section>
+
+  <section class="purpose" id="proposito">
+    <p class="section-number">02 / PROPOSITO</p>
+    <div class="purpose-content">
+      <h2>Do caderno para a tela, sem deixar o livro de lado.</h2>
+      <div class="purpose-text">
+        <p>Este projeto nasceu para tornar a rotina da biblioteca mais leve. Em vez de registrar cada retirada em folhas soltas, a escola passa a ter um controle organizado de livros, alunos e devolucoes.</p>
+        <p>Para os estudantes, significa enxergar o acervo antes de chegar ate a biblioteca: saber o que esta disponivel, acompanhar os proprios emprestimos e encontrar a proxima leitura com mais facilidade.</p>
+      </div>
+    </div>
+    <div class="purpose-points" aria-label="Principais beneficios">
+      <div><b>01</b><span>Acervo sempre consultavel</span></div>
+      <div><b>02</b><span>Emprestimos mais organizados</span></div>
+      <div><b>03</b><span>Mais tempo para ler</span></div>
+    </div>
+  </section>
+
+  <section class="team" id="quem-somos">
+    <div class="team-image" role="img" aria-label="Livros em uma estante de biblioteca"></div>
+    <div class="team-copy">
+      <p class="section-number">03 / QUEM SOMOS</p>
+      <h2 class="pam-title">PAM</h2>
+      <p class="pam-subtitle">Programadores Anônimos Maria</p>
+      <p>O PAM reúne estudantes interessados em programação e em criar soluções que ajudem a comunidade escolar. Este projeto aproxima a biblioteca e seus leitores por meio da tecnologia.</p>
+      <p>Usamos nossas habilidades para facilitar a vida de quem estuda e de quem cuida do acervo, por um motivo que continua simples e importante: a leitura. Como escreveu Cicero, <a href="https://www.brasilparalelo.com.br/artigos/conheca-as-23-melhores-frases-sobre-leitura-de-filosofos-e-escritores-que-entraram-para-a-historia#os-livros-sao-o-alimento-da-juventude-cicero" target="_blank" rel="noopener noreferrer">"Os livros sao o alimento da juventude"</a>.</p>
+      <a class="text-link" href="biblioteca.html">Entrar na biblioteca <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="donation" id="doacoes">
+    <div class="donation-copy">
+      <p class="section-number">04 / DOACAO DE LIVROS</p>
+      <h2>Tem livros em bom estado que podem ganhar novos leitores?</h2>
+      <p>Ajude a ampliar o acervo da escola. Envie seus dados e conte quais livros gostaria de doar. A equipe da biblioteca entrará em contato para combinar a avaliação e, quando possível, a inclusão no catálogo.</p>
+      <p class="donation-note">Aceitamos sugestões e doações de livros em boas condições de uso.</p>
+    </div>
+    <form class="donation-form" action="#" method="post">
+      <h3>Fale com a biblioteca</h3>
+      <label>Seu nome<input name="nome" required maxlength="150" autocomplete="name"></label>
+      <label>E-mail ou telefone<input name="contato" required maxlength="150" placeholder="Como podemos responder?"></label>
+      <label>Livros que deseja doar<textarea name="livros" required maxlength="2000" rows="4" placeholder="Informe títulos, autores e estado de conservação, se souber."></textarea></label>
+      <label>Mensagem adicional <span>(opcional)</span><textarea name="mensagem" maxlength="2000" rows="3"></textarea></label>
+      <button class="button button-primary" type="submit">Enviar contato</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <span>PAM / Biblioteca Escolar Maria de Lourdes Vieira</span>
+  <span>PAM / 2026</span>
+</footer>
+<div class="landing-appearance" aria-label="Aparência do site">
+  <button class="landing-theme-toggle" id="landingThemeToggle" data-theme-toggle type="button" aria-pressed="false"><span class="theme-label" data-theme-label>Modo escuro</span></button>
+</div>
+<script>document.querySelector(".donation-form")?.addEventListener("submit",function(e){e.preventDefault();var p=document.createElement("p");p.className="donation-feedback success";p.textContent="Demonstração offline: a mensagem não foi enviada nem salva.";this.parentElement.querySelector(".donation-feedback")?.remove();this.parentElement.insertBefore(p,this.parentElement.querySelector("h2").nextSibling);this.reset();});</script>
+</body>
+</html>
+
+

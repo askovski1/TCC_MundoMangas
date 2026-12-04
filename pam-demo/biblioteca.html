@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAM | Biblioteca Escolar Maria de Lourdes Vieira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <style>.logout-form{display:inline;margin:0}.logout-form button{cursor:pointer}.offline-demo-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0 16px}.offline-demo-controls .hint{font-size:12px;opacity:.78}.offline-demo-controls button,.offline-demo-controls a{font:inherit}.offline-mode{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}</style>
+  <link rel="stylesheet" href="css/pam-ui.css">
+  <link rel="stylesheet" href="css/auth-ui.css">
+  <link rel="stylesheet" href="css/pam-colecao.css">
+  <link rel="stylesheet" href="css/pam-global.css">
+</head>
+<body data-tipo="aluno" data-nome="Estudante de demonstração" data-csrf="" data-retirar="">
+  <div id="authScreen" style="display:none"></div>
+  <div id="appScreen">
+    <header>
+      <div class="header-row">
+        <div class="brand">
+          <div class="brand-mark school-brand" aria-hidden="true"><img src="capas/logo-maria.jpg" alt="" width="1219" height="1290"></div>
+          <div class="brand-text"><h1 id="schoolTitle">PAM</h1><span class="school-name">Biblioteca Escolar Maria de Lourdes Vieira</span></div>
+        </div>
+        <div class="appearance-controls"><button class="theme-toggle" id="themeToggle" data-theme-toggle type="button">Modo escuro</button></div>
+        <div class="header-stats" id="headerStats"></div>
+      </div>
+      <nav class="tabs" id="tabs"></nav>
+    </header>
+    <div class="pam-shortcuts offline-demo-controls">
+      <span class="offline-mode">Modo apresentação</span>
+      <span class="hint">Ações simuladas · nenhum dado é salvo</span>
+      <button class="btn secondary" id="demoRoleToggle" type="button">Alternar visualização: Bibliotecário</button>
+      <a class="btn secondary" href="index.html">Página inicial</a>
+    </div>
+    <main id="main"><div class="empty"><p class="display">Carregando biblioteca...</p></div></main>
+    <footer>Catálogo interno — a área de empréstimos e atrasados é restrita a contas de bibliotecário.</footer>
+  </div>
+  <div id="modalRoot"></div>
+  <script src="js/authors.js"></script>
+  <script src="js/pam-obras.js"></script>
+  <script src="js/offline-api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/loan-fix.js"></script>
+  <script src="js/catalogo-acesso.js" defer></script>
+  <script src="js/demo-controls.js"></script>
+</body>
+</html>
+
