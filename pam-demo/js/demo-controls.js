@@ -17,7 +17,7 @@
     const card=button.closest('.book-card-rich');
     const title=card?.querySelector('.titulo')?.textContent?.trim();
     const match=Object.entries(window.PamObras||{}).find(([,name])=>name===title);
-    if(match){event.preventDefault();event.stopImmediatePropagation();location.href=`leituras/index.html?obra=${encodeURIComponent(title)}`;}
+    if(match){event.preventDefault();event.stopImmediatePropagation();location.href=`leituras/${match[0]}.html`;}
   },true);
 })();
 

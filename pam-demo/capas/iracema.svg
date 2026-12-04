@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" role="img" aria-labelledby="t d">
-<title id="t">Capa ilustrada de Iracema, de José de Alencar</title><desc id="d">Paisagem noturna inspirada na costa cearense e na personagem Iracema.</desc>
-<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#163E4B"/><stop offset="1" stop-color="#2D6970"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4F8C8A"/><stop offset="1" stop-color="#153C4A"/></linearGradient></defs>
-<rect width="360" height="500" fill="url(#g)"/><circle cx="278" cy="130" r="48" fill="#F0D8A0"/><circle cx="294" cy="118" r="48" fill="#163E4B"/>
-<path d="M0 311q58-28 118 0t122 0 120 0v189H0z" fill="url(#sea)"/><path d="M0 354q65-15 124 0t119 0 117 0M0 389q62-12 120 0t120 0 120 0" fill="none" stroke="#9AB7A1" stroke-opacity=".5" stroke-width="2"/>
-<path d="M75 337Q89 194 179 92M80 186q-49-51-83-45 42 11 61 62M116 145q-27-66-68-75 32 23 45 85M150 112q22-67 63-82-34 29-49 86M172 99q54-46 94-39-42 5-82 54" fill="none" stroke="#C49D62" stroke-width="8" stroke-linecap="round"/>
-<path d="M0 0h360v12H0zM0 488h360v12H0z" fill="#D9B979"/><text x="28" y="42" fill="#EBD9B4" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">ROMANCE BRASILEIRO · 1865</text>
-<path d="M27 405h306" stroke="#D9B979" stroke-width="1" opacity=".7"/><text x="27" y="450" fill="#F6F0E3" font-family="Georgia,serif" font-size="40" letter-spacing="1">IRACEMA</text><text x="29" y="474" fill="#EBD9B4" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">JOSÉ DE ALENCAR</text></svg>
-
